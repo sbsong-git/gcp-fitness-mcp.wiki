@@ -148,9 +148,7 @@ Claude Desktop 설정 파일 위치
 
 ![](https://github.com/sbsong-git/gcp-fitness-mcp/blob/main/img/13.png?raw=true)
 
-![](https://github.com/sbsong-git/gcp-fitness-mcp/blob/main/img/13a.png?raw=true)
-
-
+![](https://github.com/sbsong-git/gcp-fitness-mcp/blob/main/img/13_a.png?raw=true)
 
 (설정 완료 되면 위와 같은 메세지가 브라우저 상에서 표시 됩니다)
 
